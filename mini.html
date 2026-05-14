@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For My Best Friend</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", Arial, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: radial-gradient(circle at top, #8be9ff, #8b5cf6, #090015);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+      color: white;
+      text-align: center;
+      padding: 18px;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 470px;
+      padding: 32px 24px;
+      border-radius: 32px;
+      background: rgba(255, 255, 255, 0.13);
+      backdrop-filter: blur(18px);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      box-shadow: 0 0 45px rgba(139, 233, 255, 0.65);
+      z-index: 5;
+      animation: pop 0.8s ease;
+    }
+
+    @keyframes pop {
+      from {
+        transform: scale(0.75);
+        opacity: 0;
+      }
+      to {
+        transform: scale(1);
+        opacity: 1;
+      }
+    }
+
+    .step {
+      display: none;
+      animation: fadeIn 0.8s ease;
+    }
+
+    .step.active {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(28px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    h1 {
+      font-size: 31px;
+      margin-bottom: 16px;
+      text-shadow: 0 0 18px #7dd3fc;
+    }
+
+    p {
+      font-size: 18px;
+      line-height: 1.75;
+      margin: 12px 0;
+    }
+
+    button {
+      margin-top: 22px;
+      padding: 14px 28px;
+      border: none;
+      border-radius: 50px;
+      background: linear-gradient(135deg, #38bdf8, #a78bfa);
+      color: white;
+      font-size: 17px;
+      font-weight: bold;
+      cursor: pointer;
+      box-shadow: 0 0 25px rgba(56, 189, 248, 0.8);
+      transition: 0.3s ease;
+    }
+
+    button:hover {
+      transform: scale(1.08);
+      box-shadow: 0 0 38px rgba(255, 255, 255, 0.9);
+    }
+
+    .heart {
+      position: absolute;
+      font-size: 24px;
+      animation: float 6s linear infinite;
+      opacity: 0.85;
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    @keyframes float {
+      0% {
+        transform: translateY(100vh) scale(0.4) rotate(0deg);
+        opacity: 0;
+      }
+      45% {
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(-10vh) scale(1.35) rotate(360deg);
+        opacity: 0;
+      }
+    }
+
+    .big-friend {
+      font-size: 38px;
+      color: #fff;
+      text-shadow: 0 0 25px #38bdf8, 0 0 55px #a78bfa;
+      animation: heartbeat 1.2s infinite;
+      margin-bottom: 20px;
+    }
+
+    @keyframes heartbeat {
+      0% { transform: scale(1); }
+      25% { transform: scale(1.06); }
+      50% { transform: scale(1); }
+      75% { transform: scale(1.1); }
+      100% { transform: scale(1); }
+    }
+
+    .shayari {
+      font-size: 19px;
+      color: #ecfeff;
+      line-height: 2;
+      margin-top: 16px;
+    }
+
+    .small {
+      font-size: 14px;
+      opacity: 0.9;
+      margin-top: 18px;
+    }
+
+    .glow {
+      color: #ffffff;
+      font-weight: bold;
+      text-shadow: 0 0 12px #38bdf8;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="card">
+
+    <div class="step active">
+      <h1>Ek Secret Hai... 💌</h1>
+      <p>Par seedha nahi bataunga...</p>
+      <button onclick="nextStep()">Pehla raaz kholo ✨</button>
+    </div>
+
+    <div class="step">
+      <h1>Ruko Zara... 😌</h1>
+      <p>Yeh normal baat nahi hai, isliye suspense zaroori hai.</p>
+      <button onclick="nextStep()">Aage padho 💫</button>
+    </div>
+
+    <div class="step">
+      <h1>Ek Baat Sach Hai... 🌙</h1>
+      <p>Kuch log life me bas aate nahi, apni jagah bana lete hain.</p>
+      <button onclick="nextStep()">Phir kya? 💙</button>
+    </div>
+
+    <div class="step">
+      <h1>Tumhari Baat Alag Hai... 🌸</h1>
+      <p>Tumse baat karke mood automatically thoda better ho jata hai.</p>
+      <button onclick="nextStep()">Achha? Aur bolo 😄</button>
+    </div>
+
+    <div class="step">
+      <h1>Ek Honest Feeling... 🫶</h1>
+      <p>Har friend special nahi hota, par kuch friends family jaisi feeling de dete hain.</p>
+      <button onclick="nextStep()">Aage bolo 💕</button>
+    </div>
+
+    <div class="step">
+      <h1>Tum Waisi Hi Ho... 🥺</h1>
+      <p>Jiske saath bina reason ke bhi baat karne ka mann kare.</p>
+      <button onclick="nextStep()">Seriously? 🥹</button>
+    </div>
+
+    <div class="step">
+      <h1>Thoda Emotional Hai... 💫</h1>
+      <p>Life me sab log samajhne nahi aate, kuch log bas saath dene aate hain.</p>
+      <button onclick="nextStep()">Aur main? 💙</button>
+    </div>
+
+    <div class="step">
+      <h1>Tum Mere Liye... 🌹</h1>
+      <p>Ek aisi best friend ho, jiske hone se life thodi easy lagti hai.</p>
+      <button onclick="nextStep()">Last button kholo 🫶</button>
+    </div>
+
+    <div class="step">
+      <h1>Bas Ek Last Button... 💌</h1>
+      <p>Iske baad jo likha hai, wo mazaak nahi... dil se hai.</p>
+      <button onclick="nextStep()">Open My Friendship 💙</button>
+    </div>
+
+    <div class="step">
+      <h1 class="big-friend">You Are My Best Friend 💙</h1>
+
+      <p class="shayari">
+        Rishton ke naam bahut hote hain,<br>
+        Par kuch log bina naam ke bhi apne hote hain.<br><br>
+
+        Tu meri life ki woh dost hai,<br>
+        Jiske saath baat karke dil halka ho jata hai.<br><br>
+
+        Teri ek “hmm” bhi kabhi-kabhi sahara lagti hai,<br>
+        Aur teri ek smile poore din ka kinara lagti hai.<br><br>
+
+        Main vaada nahi karta ki har problem solve kar dunga,<br>
+        Par itna zaroor kehta hu —  
+        <span class="glow">jab bhi tu udaas hogi, main tujhe akela feel nahi hone dunga.</span><br><br>
+
+        Kyuki tu sirf dost nahi,<br>
+        meri life ka woh calm corner hai,<br>
+        jahan main bina dare apni baat rakh sakta hu. 💙
+      </p>
+
+      <p class="small">Bas hamesha aise hi meri best friend rehna... tu sach me special hai. 🌸</p>
+    </div>
+
+  </div>
+
+  <script>
+    let currentStep = 0;
+    const steps = document.querySelectorAll(".step");
+
+    function nextStep() {
+      steps[currentStep].classList.remove("active");
+      currentStep++;
+
+      if (currentStep < steps.length) {
+        steps[currentStep].classList.add("active");
+      }
+    }
+
+    function createHeart() {
+      const heart = document.createElement("div");
+      heart.className = "heart";
+      heart.innerHTML = ["💙", "💫", "✨", "🌸", "🫶", "💕"][Math.floor(Math.random() * 6)];
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.animationDuration = (Math.random() * 3 + 4) + "s";
+      heart.style.fontSize = (Math.random() * 22 + 16) + "px";
+      document.body.appendChild(heart);
+
+      setTimeout(() => {
+        heart.remove();
+      }, 7000);
+    }
+
+    setInterval(createHeart, 300);
+  </script>
+
+</body>
+</html>
